@@ -1,0 +1,9 @@
+[package]
+name = "wglint"
+version = "0.1.0"
+edition = "2021"
+description = "Check WireGuard configs for routing clashes, bad keys and weak settings"
+license = "MIT"
+repository = "https://github.com/subnetsmith/wglint"
+
+[dependencies]
