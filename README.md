@@ -7,7 +7,7 @@ Check a WireGuard config file (like `/etc/wireguard/wg0.conf`) for mistakes that
 ## Install
 
 ```
-cargo install --git https://github.com/subnetsmith/wglint
+cargo install wglint
 ```
 
 No Rust? Download a ready-to-run program for Linux, Windows or macOS from [Releases](https://github.com/subnetsmith/wglint/releases/latest).

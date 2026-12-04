@@ -5,5 +5,8 @@ edition = "2021"
 description = "Check WireGuard configs for routing clashes, bad keys and weak settings"
 license = "MIT"
 repository = "https://github.com/subnetsmith/wglint"
+readme = "README.md"
+keywords = ["wireguard", "vpn", "linter", "security", "config"]
+categories = ["command-line-utilities", "network-programming"]
 
 [dependencies]
