@@ -8,7 +8,7 @@ jobs:
   create:
     runs-on: ubuntu-latest
     steps:
-      - run: gh release create "$GITHUB_REF_wglint" -R "$GITHUB_REPOSITORY" --title "$GITHUB_REF_wglint" --notes "Ready-to-run programs. Download the one for your system; no Rust needed."
+      - run: gh release create "$GITHUB_REF_NAME" -R "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" --notes "Ready-to-run programs. Download the one for your system; no Rust needed."
         env:
           GH_TOKEN: ${{ github.token }}
   build:
@@ -33,4 +33,4 @@ jobs:
           src=target/release/wglint
           if [ "$RUNNER_OS" = Windows ]; then src=$src.exe; fi
           cp "$src" "${{ matrix.asset }}"
-          gh release upload "$GITHUB_REF_wglint" "${{ matrix.asset }}"
+          gh release upload "$GITHUB_REF_NAME" "${{ matrix.asset }}"
