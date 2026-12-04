@@ -1,5 +1,7 @@
 # wglint
 
+[![tests](https://github.com/subnetsmith/wglint/actions/workflows/ci.yml/badge.svg)](https://github.com/subnetsmith/wglint/actions/workflows/ci.yml)
+
 Check a WireGuard config file (like `/etc/wireguard/wg0.conf`) for mistakes that break routing or weaken the tunnel.
 
 ## Install
@@ -7,6 +9,8 @@ Check a WireGuard config file (like `/etc/wireguard/wg0.conf`) for mistakes that
 ```
 cargo install --git https://github.com/subnetsmith/wglint
 ```
+
+No Rust? Download a ready-to-run program for Linux, Windows or macOS from [Releases](https://github.com/subnetsmith/wglint/releases/latest).
 
 ## Use
 
