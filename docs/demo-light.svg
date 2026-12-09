@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="833" height="363" viewBox="0 0 833 363" role="img" aria-label="wglint samples/server.conf and its output">
+<rect width="833" height="363" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="832" height="362" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<line x1="0.5" y1="40" x2="832.5" y2="40" stroke="#d0d7de"/>
+<circle cx="24" cy="20" r="5" fill="#d0d7de"/><circle cx="42" cy="20" r="5" fill="#d0d7de"/><circle cx="60" cy="20" r="5" fill="#d0d7de"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13">
+<text x="32" y="77" xml:space="preserve"><tspan fill="#1a7f37">$</tspan> <tspan fill="#1f2328" font-weight="700">wglint samples/server.conf</tspan></text>
+<text x="32" y="96" fill="#1f2328" xml:space="preserve"><tspan fill="#cf222e" font-weight="700">HIGH</tspan>  line 19: AllowedIPs 10.66.0.2/32 is also given to another peer (line 13); only one peer will</text>
+<text x="32" y="115" fill="#1f2328" xml:space="preserve">               get that traffic</text>
+<text x="32" y="134" fill="#1f2328" xml:space="preserve"><tspan fill="#cf222e" font-weight="700">HIGH</tspan>  line 25: endpoint must be host:port</text>
+<text x="32" y="153" fill="#1f2328" xml:space="preserve"><tspan fill="#9a6700" font-weight="700">WARN</tspan>  line 12: the same PresharedKey is used by 2 peers (lines 12, 18); give each peer its own</text>
+<text x="32" y="172" fill="#1f2328" xml:space="preserve"><tspan fill="#9a6700" font-weight="700">WARN</tspan>  line 19: AllowedIPs 10.66.0.3/24 has host bits set; WireGuard routes the whole /24 (meant</text>
+<text x="32" y="191" fill="#1f2328" xml:space="preserve">               /32?)</text>
+<text x="32" y="210" fill="#1f2328" xml:space="preserve"><tspan fill="#9a6700" font-weight="700">WARN</tspan>  line 22: peer has no AllowedIPs, so no traffic goes to it</text>
+<text x="32" y="229" fill="#1f2328" xml:space="preserve"><tspan fill="#9a6700" font-weight="700">WARN</tspan>  line 24: unknown key `allowedip` in [peer] (typo?)</text>
+<text x="32" y="248" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">INFO</tspan>  line 6: postup runs as root through wg-quick; make sure only root can edit this file</text>
+<text x="32" y="267" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">INFO</tspan>  line 7: SaveConfig = true rewrites this file on shutdown and drops your comments and edits</text>
+<text x="32" y="286" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">INFO</tspan>  line 19: AllowedIPs 10.66.0.3/24 overlaps 10.66.0.2/32 (line 13); the longer prefix wins,</text>
+<text x="32" y="305" fill="#1f2328" xml:space="preserve">               check that is intended</text>
+<text x="32" y="324" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">INFO</tspan>  line 22: peer has no PresharedKey (an extra layer against future quantum attacks)</text>
+<text x="32" y="343" fill="#59636e" xml:space="preserve">summary: peers: 3; 2 high, 4 warn, 4 info</text>
+</g>
+</svg>

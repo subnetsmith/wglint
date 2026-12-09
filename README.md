@@ -4,6 +4,11 @@
 
 Check a WireGuard config file (like `/etc/wireguard/wg0.conf`) for mistakes that break routing or weaken the tunnel.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/demo-dark.svg">
+  <img alt="Terminal: wglint samples/server.conf, with its real output on the included sample" src="docs/demo-light.svg">
+</picture>
+
 ## Install
 
 ```
